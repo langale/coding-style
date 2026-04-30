@@ -35,7 +35,7 @@ type1_t templated_function_1() noexcept
 }
 
 template <typename unnecessarily_super_long_name_for_a_type_t, typename t2>
-using res2 = std::conditional_t<
+using Res2 = std::conditional_t<
 	std::is_integral_v<unnecessarily_super_long_name_for_a_type_t>,
 	t2,
 	unnecessarily_super_long_name_for_a_type_t>;
@@ -56,8 +56,8 @@ templated_function_3() noexcept
 	return std::numeric_limits<type1_t>::max();
 }
 
-template <auto Callable>
-decltype(Callable()) call_the_callable(
+template <auto callable>
+decltype(callable()) call_the_callable(
 	[[maybe_unused]] int a,
 	[[maybe_unused]] int b,
 	[[maybe_unused]] int c,
@@ -71,7 +71,7 @@ decltype(Callable()) call_the_callable(
 	[[maybe_unused]] int k
 ) noexcept
 {
-	const auto res = Callable();
+	const auto res = callable();
 	return res;
 }
 
