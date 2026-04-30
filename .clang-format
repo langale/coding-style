@@ -25,7 +25,6 @@ Language: Cpp
 
 # TODO:
 # - Do not indent anonymous scope blocks.
-# - Spaces between binary operators '+' and '-'.
 # - Remove spaces between binary operators '*', '/' and '%'.
 
 # File style
