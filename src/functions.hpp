@@ -44,11 +44,14 @@ void produces_error()
 	process_error(
 		std::vector{
 			enum_with_very_long_names_e::
-				This_Is_A_Very_Long_Name_That_Describes_A_Complex_Error_Scenario
+				This_Is_A_Very_Long_Name_That_Describes_A_Complex_Error_Scenario,
+			enum_with_very_long_names_e::This_Is_A_Short_Name,
+			enum_with_very_long_names_e::This_Is_A_Short_Name_A_A_A_A_A_A_A_A_A_A
 		},
 		std::vector{
 			enum_with_very_long_names_e::
-				This_Is_A_Very_Long_Name_That_Describes_A_Complex_Error_Scenario
+				This_Is_A_Very_Long_Name_That_Describes_A_Complex_Error_Scenario,
+			enum_with_very_long_names_e::This_Is_A_Short_Name
 		}
 	);
 }
@@ -108,8 +111,7 @@ function_short_name(int a, int b, int c, int d) noexcept
  * @brief function_with_a_super_long_name
  * @return
  */
-[[nodiscard]] float
-function_with_a_super_long_name_and_lots_of_params_aaaaaaaab(
+[[nodiscard]] float function_with_a_super_long_name_and_lots_of_params_aaaaaaaab(
 	[[maybe_unused]] int a,
 	[[maybe_unused]] int b,
 	[[maybe_unused]] int c,
@@ -143,9 +145,7 @@ void function_with_pointer([[maybe_unused]] float *f) noexcept
 	const int c = 3;
 	const int d = 4;
 	[[maybe_unused]] const int res1 =
-		function_with_a_super_long_name_and_lots_of_params_aaaaaaaab(
-			a, b, c, d
-		);
+		function_with_a_super_long_name_and_lots_of_params_aaaaaaaab(a, b, c, d);
 
 	const int aaaaaaaaaaaaaaaaa = 1;
 	const int bbbbbbbbbbbbbbbbb = 2;

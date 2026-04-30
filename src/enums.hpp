@@ -71,5 +71,7 @@ enum class another_enum_e {
 };
 
 enum class enum_with_very_long_names_e {
-	This_Is_A_Very_Long_Name_That_Describes_A_Complex_Error_Scenario
+	This_Is_A_Very_Long_Name_That_Describes_A_Complex_Error_Scenario,
+	This_Is_A_Short_Name,
+	This_Is_A_Short_Name_A_A_A_A_A_A_A_A_A_A
 };
