@@ -25,10 +25,10 @@
 
 #pragma once
 
-enum empty_enum {
+enum empty_enum_e {
 };
 
-enum list_of_soft_types {
+enum list_of_soft_types_e {
 	/// Doc 1
 	A,
 	/// Doc 2
@@ -41,7 +41,7 @@ enum list_of_soft_types {
 	F
 };
 
-enum asdf {
+enum asdf_e {
 	G,
 	H,
 	I,
@@ -50,7 +50,7 @@ enum asdf {
 	K
 };
 
-enum class list_of_types : int {
+enum class list_of_types_e : int {
 	Asdf,
 	B,
 	/// Only doc
@@ -60,7 +60,7 @@ enum class list_of_types : int {
 	F
 };
 
-enum class another_enum {
+enum class another_enum_e {
 	Asdf,
 	B,
 	/// Only doc
@@ -68,4 +68,8 @@ enum class another_enum {
 	D,
 	E,
 	F
+};
+
+enum class enum_with_very_long_names_e {
+	This_Is_A_Very_Long_Name_That_Describes_A_Complex_Error_Scenario
 };

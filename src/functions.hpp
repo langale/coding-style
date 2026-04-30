@@ -29,6 +29,30 @@
 #include <sstream>
 #include <vector>
 
+#include "enums.hpp"
+
+void process_error(
+	const std::vector<enum_with_very_long_names_e>& errs1,
+	const std::vector<enum_with_very_long_names_e>& errs2
+)
+{
+	// do nothing
+}
+
+void produces_error()
+{
+	process_error(
+		std::vector{
+			enum_with_very_long_names_e::
+				This_Is_A_Very_Long_Name_That_Describes_A_Complex_Error_Scenario
+		},
+		std::vector{
+			enum_with_very_long_names_e::
+				This_Is_A_Very_Long_Name_That_Describes_A_Complex_Error_Scenario
+		}
+	);
+}
+
 /**
  * @brief function_with_a_long_name
  * @return

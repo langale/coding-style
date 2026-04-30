@@ -31,31 +31,31 @@
 #include "enums.hpp"
 
 [[nodiscard]] static inline constexpr std::string_view
-type_to_string(const list_of_types& t) noexcept
+type_to_string(const list_of_types_e& t) noexcept
 {
 	switch (t) {
-	case list_of_types::Asdf:	   return "asdf";
-	case list_of_types::B:		   return "b";
-	case list_of_types::Ccccccccc: return "ccccccccc";
-	case list_of_types::D:		   return "d";
-	case list_of_types::E:
+	case list_of_types_e::Asdf:	   return "asdf";
+	case list_of_types_e::B:		   return "b";
+	case list_of_types_e::Ccccccccc: return "ccccccccc";
+	case list_of_types_e::D:		   return "d";
+	case list_of_types_e::E:
 		std::cout << "We are supposed to do something important here\n";
 		return "e";
-	case list_of_types::F: return "f";
+	case list_of_types_e::F: return "f";
 	}
 	return "?";
 }
 
 [[nodiscard]] static inline constexpr std::string_view
-type_to_string2(const list_of_types& t) noexcept
+type_to_string2(const list_of_types_e& t) noexcept
 {
 	switch (t) {
-	case list_of_types::Asdf:	   return "asdf";
-	case list_of_types::B:		   return "b";
-	case list_of_types::Ccccccccc: return "ccccccccc";
-	case list_of_types::D:		   return "d";
-	case list_of_types::F:		   return "f";
-	case list_of_types::E:
+	case list_of_types_e::Asdf:	   return "asdf";
+	case list_of_types_e::B:		   return "b";
+	case list_of_types_e::Ccccccccc: return "ccccccccc";
+	case list_of_types_e::D:		   return "d";
+	case list_of_types_e::F:		   return "f";
+	case list_of_types_e::E:
 		std::cout << "We are supposed to do something important here\n";
 		return "e";
 	}
